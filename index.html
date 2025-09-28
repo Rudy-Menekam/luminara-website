@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link href="/src/style.css" rel="stylesheet">
+  <link rel="icon" type="logo" href="/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luminara</title>
+</head>
+
+<body>
+    <!-- Navbar -->
+  <nav class="pt-[44px] p-4">
+    <div class="max-w-7xl mx-auto flex items-center justify-between py-4">
+      <!-- Logo -->
+       <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="src/assets/images/logo.png" class="w-[168px] h-[50px]" alt="Luminara Logo" />
+      </a>
+
+      <!-- Menu -->
+      <ul class="hidden md:flex md:items-center md:space-x-8">
+            <li>
+              <a href="#"
+                class="py-2 px-3 md:p-0 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:dark:text-blue-500"
+                aria-current="page">Home</a>
+            </li>
+            <li>
+              <a href="#"
+                class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">About</a>
+            </li>
+            <li>
+              <a href="#"
+                class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Services</a>
+            </li>
+            <li>
+              <a href="#"
+                class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Contact</a>
+            </li>
+            <li>
+              <a href="#"
+                class="relative z-10 hover:opacity-80 text-white bg-[#3063f4] hover:bg-[#2b59dc] focus:ring-4 focus:outline-none focus:ring-blue-300 font-semibold rounded-lg text-[16px] px-3 py-4 text-center w-[164px] h-[56px]">Get
+                In Touch</a>
+            </li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+       <div class="flex md:hidden">
+          <button id="menu-btn" type="button"
+            class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+            aria-controls="navbar-menu" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M1 1h15M1 7h15M1 13h15" />
+            </svg>
+          </button>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden flex flex-col items-center absolute top-[130px]  left-0 w-full gap-4 md:hidden bg-[#ffffff] z-50 py-4 space-y-4">
+    
+              <a href="#"
+                class="py-2 px-3 md:p-0 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:dark:text-blue-500"
+                aria-current="page">Home</a>
+           
+              <a href="#"
+                class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">About</a>
+           
+              <a href="#"
+                class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Services</a>
+            
+              <a href="#"
+                class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Contact</a>
+            
+              <a href="#"
+                class="relative z-10 hover:opacity-80 text-white bg-[#3063f4] hover:bg-[#2b59dc] focus:ring-4 focus:outline-none focus:ring-blue-300 font-semibold rounded-lg text-[16px] px-3 py-4 text-center w-[164px] h-[56px]">Get
+                In Touch</a>
+            
+    </div>
+  </nav>
+
+
+  <!--Hero section-->
+  <section class="p-4 md:pt-[76px]">
+     <!-- Gradient Glow Background -->
+     <div class="absolute top-1/2 left-1/2 
+            w-[250px] h-[250px] sm:w-[350px] sm:h-[350px] lg:w-[500px] lg:h-[500px] 
+            bg-[#0C5DB8] rounded-full blur-[100px] sm:blur-[120px] lg:blur-[150px] opacity-50 
+            -translate-x-1/2 -translate-y-1/2 z-0"></div>
+    <div class="absolute lg:left-[55%] lg:bottom-[17%] -bottom-0
+            w-[200px] h-[200px] sm:w-[150px] sm:h-[150px] lg:w-[500px] lg:h-[500px] 
+            bg-[#1C3A8E] rounded-full blur-[100px] sm:blur-[120px] lg:blur-[150px] opacity-50 
+            translate-x-1/2 -translate-y-1/2 z-0"></div>
+
+    <div class="flex flex-col relative gap-[50px] md:flex-col lg:flex-row max-w-screen-xl py-8 mx-auto">
+      <div class="flex flex-col gap-[46px]">
+        <div class="gradient-container">
+          <p> Meet Luminara</p>
+        </div>
+        <div>
+          <h1 class="text-[48px] font-semibold tracking-tight text-balance text-[#2E2E2E] sm:text-7xl dark:text-white">
+            Global Technology <span class="text-[#2B59DC]">Consultancy</span></h1>
+          <p class="text-[20px] text-[#2E2E2E] pt-[28px] md:pr-[276px]">We design, build, and maintain software and
+            applications for startups, banks, and
+            enterprises</p>
+        </div>
+        <button type="button"
+          class="bg-[#3063f4] text-white px-6 py-2 rounded-md text-[16px] hover:bg-[#2b59dc] w-full md:w-[238px] h-[56px]">Free
+          Consultation</button>
+        <div class="flex flex-row gap-[73px] items-center">
+          <div>
+            <h1 class="text-[48px] text-[#2E2E2E]">100+</h1>
+            <p class="text-[20px] text-[#6B7280]">Projects Done</p>
+          </div>
+          <div class="w-0.5 h-14 bg-[#6B7280]"></div>
+          <div>
+            <h1 class="text-[48px] text-[#2E2E2E]">19+</h1>
+            <p class="text-[20px] text-[#6B7280]">Years in business</p>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-row justify-end items-end ">
+        <img src="src/assets/images/pattern.png" class="w-[104px] h-[107px]" alt="">
+        <img src="src/assets/images/hero-image.png" class="w-[740px] h-full" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!--About US-->
+  <section class="p-4 w-full">
+    <div class="flex flex-col gap-[48px] max-w-screen-xl py-20 md:py-40 mx-auto">
+      <div>
+        <p class="text-[20px] font-medium text-[#2B59DC]">About Company</p>
+        <h1 class="text-[48px] tracking-tight text-balance text-[#2E2E2E] sm:text-7xl dark:text-white pt-[20px]">Expert
+          Tech
+          Solutions for Modern Businesses</h1>
+      </div>
+      <div class="flex flex-col md:flex-col lg:flex-row gap-[40px] justify-center">
+        <img src="src/assets/images/about-img.png"
+          class="w-full h-full rounded-xl md:w-full lg:w-[45%] md:rounded-[24px] bg-gray-200 mx-auto" alt="">
+        <div class="flex flex-col gap-[40px] md:gap-[82px]">
+          <div>
+            <p class="text-[20px] font-light leading-relaxed mt-4 mb-4 text-[#2E2E2E]">We are a remote-first technology
+              consultancy with a diverse team across Europe, Africa, and
+              Asia. Our mission is to help startups, banks, and enterprises develop and manage top-tier
+              technology solutions cost-effectively and efficiently. </p>
+            <p class="text-[20px] font-light leading-relaxed mt-0 mb-4 text-[#2E2E2E]">
+              As your tech partner, we commit to handling all technological challenges, allowing you to
+              concentrate on the crucial aspects of your business growth.</p>
+          </div>
+          <div class="grid md:grid-cols-2 md:grid-rows-2 gap-[32px] md:gap-6">
+            <div class="flex gap-4">
+              <img src="src/assets/icons/arrow.svg" alt="">
+              <div class="flex gap-2 items-center">
+                <h1 class="text-[28px] text-[#2E2E2E]">99%</h1>
+                <p class="text-[20px] text-[#6B7280]">Projects completed</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <img src="src/assets/icons/arrow.svg" alt="">
+              <div class="flex gap-2 items-center">
+                <h1 class="text-[28px] text-[#2E2E2E]">7</h1>
+                <p class="text-[20px] text-[#6B7280]">Countires</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <img src="src/assets/icons/arrow.svg" alt="">
+              <div class="flex gap-2 items-center">
+                <h1 class="text-[28px] text-[#2E2E2E]">10</h1>
+                <p class="text-[20px] text-[#6B7280]">Industries</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <img src="src/assets/icons/arrow.svg" alt="">
+              <div class="flex gap-2 items-center">
+                <h1 class="text-[28px] text-[#2E2E2E]">15</h1>
+                <p class="text-[20px] text-[#6B7280]">Developers</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!--Services-->
+  <section class="p-4 w-full bg-[#eaeffe]">
+    <div class="flex flex-col gap-[48px] max-w-screen-xl py-20 md:py-40 mx-auto">
+      <div class="md:pr-[50%]">
+        <p class="text-[20px] font-medium text-[#2B59DC]">Services</p>
+        <h1 class="text-[48px] tracking-tight text-balance text-[#2E2E2E] sm:text-7xl dark:text-white pt-[20px]">
+          Services that we provide</h1>
+      </div>
+      <div class="flex flex-col md:flex-row gap-[20px] gap-y-4">
+        <!-- card 1 -->
+        <div class="col-span-12 sm:col-span-6 md:col-span-3">
+          <card class="w-full flex flex-col gap-[20px]">
+            <img src="src/assets/images/img-1.png" alt="img-1" class="rounded-xl w-full h-70 object-cover" />
+
+            <div class="relative h-2.5 w-full rounded-2xl bg-[#bfcffc]">
+              <div class="absolute left-0 top-0 h-full w-1/2 rounded-2xl bg-[#2B59DC]"></div>
+            </div>
+
+            <div class="flex flex-row mt-2 gap-2 items-end justify-end">
+
+              <!-- Description -->
+              <div>
+                <h1 class="text-[22px] font-semibold text-[#2E2E2E] mb-4">Software Engineering</h1>
+                <p class="text-[16px] text-[#2E2E2E] leading-relaxed mb-6">Luminara Software excels in delivering
+                  world-class software
+                  development services that empower businesses to stay ahead in a competitive digital landscape.</p>
+              </div>
+
+
+              <!-- Icon -->
+              <img src="src/assets/icons/Arrow circle up.svg" alt="">
+
+            </div>
+          </card>
+        </div>
+        <!-- card 2 -->
+        <div class="col-span-12 sm:col-span-6 md:col-span-3">
+          <card class="w-full flex flex-col gap-[20px]">
+            <img src="src/assets/images/img-2.png" alt="img-1" class="rounded-xl w-full h-70 object-cover" />
+
+            <div class="relative h-2.5 w-full rounded-2xl bg-[#bfcffc]">
+              <div class="absolute left-0 top-0 h-full w-1/2 rounded-2xl bg-[#2B59DC]"></div>
+            </div>
+
+            <div class="flex flex-row mt-2 gap-2 items-end justify-end">
+
+              <!-- Description -->
+              <div>
+                <h1 class="text-[22px] font-semibold text-[#2E2E2E] mb-4">Enterprise Software as a Service (SaaS)</h1>
+                <p class="text-[16px] text-[#2E2E2E] leading-relaxed mb-6">Luminara Software is a global leader in
+                  enterprise SaaS solutions, specializing in driving digital transformation through innovative
+                  technology consultancy.</p>
+              </div>
+
+
+              <!-- icon -->
+              <img src="src/assets/icons/Arrow circle up.svg" alt="">
+
+            </div>
+          </card>
+        </div>
+        <!-- card 3 -->
+        <div class="col-span-12 sm:col-span-6 md:col-span-3">
+          <card class="w-full flex flex-col gap-[20px]">
+            <img src="src/assets/images/img-3.png" alt="img-1" class="rounded-xl w-full h-70 object-cover" />
+
+            <div class="relative h-2.5 w-full rounded-2xl bg-[#bfcffc]">
+              <div class="absolute left-0 top-0 h-full w-1/2 rounded-2xl bg-[#2B59DC]"></div>
+            </div>
+
+            <div class="flex flex-row mt-2 gap-2 items-end justify-end">
+
+              <!-- Description -->
+              <div>
+                <h1 class="text-[22px] font-semibold text-[#2E2E2E] mb-4">Proof of Concept (POC)</h1>
+                <p class="text-[16px] text-[#2E2E2E] leading-relaxed mb-6">For startups and businesses looking for a
+                  partnership model, our Revenue Sharing option aligns our success with yours. We invest our resources
+                  and expertise...</p>
+              </div>
+
+
+              <!-- Icon -->
+              <img src="src/assets/icons/Arrow circle up.svg" alt="">
+
+            </div>
+          </card>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--WHy choose us-->
+  <section class="p-4 w-full bg-[#264fc3]">
+    <div class="flex flex-col md:flex-row items-center max-w-screen-xl py-20 md:py-20 mx-auto gap-[78px]">
+      <div class="flex flex-col gap-[48px]">
+        <div>
+          <p class="text-[20px] font-medium text-[#F9FAFB]">Why Choose Us</p>
+          <h1 class="text-[48px] tracking-tight text-balance text-[#F9FAFB] sm:text-7xl dark:text-white pt-[20px]">Our
+            numbers is the result of our work</h1>
+        </div>
+        <p class="text-[20px] font-light leading-relaxed mt-4 mb-4 text-[#F9FAFB]">We combined an engineering team
+          serving clients from 2005 and a management team with 19+ years in IT who helped Fortune over 20 companies
+          create better IT solutions.</p>
+      </div>
+      <div class="bg-[#eaeffe] rounded-2xl p-4 w-full md:w-396">
+        <img src="src/assets/images/why-img.png" alt="chart" class="rounded-xl w-full h-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!--Projects-->
+  <section class="p-4 w-full bg-[#ffffff]">
+    <div class="flex flex-col gap-[48px] max-w-screen-xl py-20 md:py-40 mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end gap-6">
+        <div class="lg:pr-[30%] md:pr-[5%]">
+          <p class="text-[20px] font-medium text-[#2B59DC]">Our Projects</p>
+          <h1 class="text-[48px] tracking-tight text-balance text-[#2E2E2E] sm:text-7xl dark:text-white pt-[20px]">Check
+            our Latest Project</h1>
+        </div>
+        <button type="button"
+          class="inline-flex items-center justify-center gap-4 bg-[#3063f4] text-white px-6 py-2 rounded-md text-[16px] hover:bg-[#2b59dc] w-[200px] h-[56px]">All
+          Projects
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+          </svg>
+
+        </button>
+      </div>
+      <div class="flex flex-col md:flex-row gap-[30px]">
+        <!-- card 1 -->
+        <div class="col-span-12 sm:col-span-6 md:col-span-3 bg-[#eaeffe] rounded-2xl p-4">
+          <card class="w-full flex flex-col gap-[20px]">
+            <img src="src/assets/images/plazz.png" alt="img-1" class="rounded-xl w-full h-85 object-cover " />
+
+            <div>
+              <h1 class="text-[22px] font-semibold text-[#2E2E2E] mb-4">Plazzaa Marketplace</h1>
+              <p class="text-[16px] text-[#2E2E2E] leading-relaxed mb-6">Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </card>
+        </div>
+        <!-- card 1 -->
+        <div class="col-span-12 sm:col-span-6 md:col-span-3 bg-[#eaeffe] rounded-2xl p-4">
+          <card class="w-full flex flex-col gap-[20px]">
+            <img src="src/assets/images/scholaris.png" alt="img-1" class="rounded-xl w-full h-85 object-cover" />
+
+            <div>
+              <h1 class="text-[22px] font-semibold text-[#2E2E2E] mb-4">Scholaris</h1>
+              <p class="text-[16px] text-[#2E2E2E] leading-relaxed mb-6">Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </card>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Blog-->
+  <section class="p-4 w-full">
+    <div class="flex flex-col gap-[48px] max-w-screen-xl py-20 md:py-40 mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end gap-6">
+        <div class="md:pr-[20%]">
+          <p class="text-[20px] font-medium text-[#2B59DC]">Blog</p>
+          <h1 class="text-[48px] tracking-tight text-balance text-[#2E2E2E] sm:text-7xl dark:text-white pt-[20px]">
+            Read Our Latest Tips & Tricks</h1>
+        </div>
+        <button type="button"
+          class="inline-flex items-center justify-center gap-4 bg-[#3063f4] text-white px-6 py-2 rounded-md text-[16px] hover:bg-[#2b59dc] w-[228px] h-[56px]">View
+          All Articles
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+          </svg>
+
+        </button>
+      </div>
+      <div class="flex flex-col md:flex-row gap-[16px]">
+        <div class="">
+          <div class=" border border-[#E3E3EC] rounded-lg mb-6 tracking-wide ">
+            <div class="md:flex-shrink-0">
+              <img src="src/assets/images/img-4.png" alt="" class="w-full h-74  rounded-lg rounded-b-none">
+            </div>
+            <div class="px-4 py-4 mt-2 w-full flex flex-col gap-[16px] ">
+              <div class="flex gap-2">
+                <p class="text-[16px] text-[#6B7280]">02 December 2024</p>
+                <p class="text-[16px] text-[#6B7280]">.</p>
+                <p class="text-[16px] text-[#6B7280]">Business</p>
+              </div>
+              <h2 class="font-bold text-2xl text-gray-800 tracking-normal">Planning your online business goals with a
+                specialist</h2>
+              <a href="#" class="text-blue-500 text-xs inline-flex items-center gap-4">Learn
+                More
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                  stroke="currentColor" class="size-6">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="">
+          <div class=" border border-[#E3E3EC] rounded-lg mb-6 tracking-wide ">
+            <div class="md:flex-shrink-0">
+              <img src="src/assets/images/img-6.png" alt="" class="w-full h-74 rounded-lg rounded-b-none">
+            </div>
+            <div class="px-4 py-4 mt-2 w-full flex flex-col gap-[16px] ">
+              <div class="flex gap-2">
+                <p class="text-[16px] text-[#6B7280]">02 December 2024</p>
+                <p class="text-[16px] text-[#6B7280]">.</p>
+                <p class="text-[16px] text-[#6B7280]">Business</p>
+              </div>
+              <h2 class="font-bold text-2xl text-gray-800 tracking-normal">Planning your online business goals with a
+                specialist</h2>
+              <a href="#" class="text-blue-500 text-xs inline-flex items-center gap-4">Learn
+                More
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                  stroke="currentColor" class="size-6">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="">
+          <div class=" border border-[#E3E3EC] rounded-lg mb-6 tracking-wide ">
+            <div class="md:flex-shrink-0">
+              <img src="src/assets/images/img-5.png" alt="" class="w-full h-74 rounded-lg rounded-b-none">
+            </div>
+            <div class="px-4 py-4 mt-2 w-full flex flex-col gap-[16px] ">
+              <div class="flex gap-2">
+                <p class="text-[16px] text-[#6B7280]">02 December 2024</p>
+                <p class="text-[16px] text-[#6B7280]">.</p>
+                <p class="text-[16px] text-[#6B7280]">Business</p>
+              </div>
+              <h2 class="font-bold text-2xl text-gray-800 tracking-normal">Planning your online business goals with a
+                specialist</h2>
+              <a href="#" class="text-blue-500 text-xs inline-flex items-center gap-4">Learn
+                More
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                  stroke="currentColor" class="size-6">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--CTA-->
+  <section class="p-4 w-full">
+    <div
+      class="flex flex-col md:flex-row gap-2 md:justify-between max-w-screen-xl mx-auto w-full h-70 mix-blend-multiply bg-center bg-cover md:items-center justify-center py-20 px-8 md:px-24 rounded-xl overflow-hidden bg-[#264FC3] "
+      style="background-image: url('src/assets/images/cta-img.png');">
+      <h2 class="text-[30px] md:text-[36px] tracking-tight text-balance text-[#ffffff] dark:text-white md:pt-[20px] md:pr-[15%]">Ready
+        To Get Free Consulations For Any Kind Of It Solutions ?</h2>
+      <button type="button"
+        class="text-white bg-[#3063f4] hover:bg-[#2b59dc] focus:ring-4 focus:outline-none focus:ring-blue-300 font-semibold rounded-lg text-[16px] px-4 py-2 text-center w-[164px] h-[56px]">Get
+        In Touch</button>
+    </div>
+  </section>
+
+  <!--Footer-->
+  <footer>
+    <div class="flex flex-col md:flex-row justify-between p-4 gap-4 max-w-screen-xl mx-auto pt-20 pb-10">
+      <div class="flex flex-col gap-4">
+        <img src="src/assets/images/logo.png" class="w-[168px] h-[50px]" alt="Luminara Logo" />
+        <p class="text-[14px] text-[#6B7280] md:pr-[44%]">Luminara Software Limited is a software consultancy and
+          development</p>
+        <h2 class="text-[20px] font-medium tracking-wide text-[#2E2E2E]">Opening Hours</h2>
+        <div>
+          <p class="text-[14px] text-[#6B7280]">Mon to Fri: 9am to 5pm</p>
+          <p class="text-[14px] text-[#6B7280]">Sat & Sun: closed</p>
+        </div>
+        <a href="javascript:;"
+          class="p-2 rounded-full flex items-center border border-gray-300 justify-center transition-all duration-500 hover:border-gray-100 hover:bg-gray-100 w-12">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 72 72" fill="none">
+            <path
+              d="M24.7612 55.999V28.3354H15.5433V55.999H24.7621H24.7612ZM20.1542 24.5591C23.3679 24.5591 25.3687 22.4348 25.3687 19.7801C25.3086 17.065 23.3679 15 20.2153 15C17.0605 15 15 17.065 15 19.7799C15 22.4346 17.0001 24.5588 20.0938 24.5588H20.1534L20.1542 24.5591ZM29.8633 55.999H39.0805V40.5521C39.0805 39.7264 39.1406 38.8985 39.3841 38.3088C40.0502 36.6562 41.5668 34.9455 44.1138 34.9455C47.4484 34.9455 48.7831 37.4821 48.7831 41.2014V55.999H58V40.1376C58 31.6408 53.4532 27.6869 47.3887 27.6869C42.4167 27.6869 40.233 30.4589 39.0198 32.347H39.0812V28.3364H29.8638C29.9841 30.9316 29.8631 56 29.8631 56L29.8633 55.999Z"
+              fill="#6B7280" />
+          </svg></a>
+
+      </div>
+      <div class="flex flex-col md:flex-row gap-[30px] md:gap-[76px]">
+        <div>
+          <h2 class="text-[22px] tracking-wide text-[#2E2E2E]">Menu</h2>
+          <ul class="mt-2 space-y-2">
+            <li><a href="/" class="text-[#6B7280] text-[14px]">Home</a></li>
+            <li><a href="/" class="text-[#6B7280] text-[14px]">About</a></li>
+            <li><a href="/" class="text-[#6B7280] text-[14px]">Services</a></li>
+            <li><a href="/" class="text-[#6B7280] text-[14px]">Projects</a></li>
+            <li><a href="/" class="text-[#6B7280] text-[14px]">Blog</a></li>
+            <li><a href="/" class="text-[#6B7280] text-[14px]">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-[22px] tracking-wide text-[#2E2E2E]">Services</h2>
+          <ul class="mt-2 space-y-2">
+            <li><a href="/" class="text-[#6B7280] text-[14px]">Software Engineering</a></li>
+            <li><a href="/" class="text-[#6B7280] text-[14px]">Enterprise Software as a Service (SaaS)</a></li>
+            <li><a href="/" class="text-[#6B7280] text-[14px]">Proof of Concept(POC)</a></li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-4">
+          <h2 class="text-[22px] tracking-wide text-[#2E2E2E]">Office</h2>
+          <div class="flex flex-col gap-2">
+            <h2 class="text-[14px] font-medium tracking-wide text-[#2E2E2E]">United Kingdom</h2>
+            <div class="flex gap-4">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#2B59DC" class="size-4">
+                <path fill-rule="evenodd"
+                  d="m11.54 22.351.07.04.028.016a.76.76 0 0 0 .723 0l.028-.015.071-.041a16.975 16.975 0 0 0 1.144-.742 19.58 19.58 0 0 0 2.683-2.282c1.944-1.99 3.963-4.98 3.963-8.827a8.25 8.25 0 0 0-16.5 0c0 3.846 2.02 6.837 3.963 8.827a19.58 19.58 0 0 0 2.682 2.282 16.975 16.975 0 0 0 1.145.742ZM12 13.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"
+                  clip-rule="evenodd" />
+              </svg>
+              <p class="text-[14px] text-[#6B7280]">London NW6, UK</p>
+            </div>
+            <div class="flex gap-4">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#2B59DC" class="size-4">
+                <path fill-rule="evenodd"
+                  d="M1.5 4.5a3 3 0 0 1 3-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 0 1-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 0 0 6.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 0 1 1.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 0 1-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5Z"
+                  clip-rule="evenodd" />
+              </svg>
+              <p class="text-[14px] text-[#6B7280]">+44 790000 0000</p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-2">
+            <h2 class="text-[14px] font-medium tracking-wide text-[#2E2E2E]">Nigeria</h2>
+            <div class="flex gap-4">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#2B59DC" class="size-4">
+                <path fill-rule="evenodd"
+                  d="m11.54 22.351.07.04.028.016a.76.76 0 0 0 .723 0l.028-.015.071-.041a16.975 16.975 0 0 0 1.144-.742 19.58 19.58 0 0 0 2.683-2.282c1.944-1.99 3.963-4.98 3.963-8.827a8.25 8.25 0 0 0-16.5 0c0 3.846 2.02 6.837 3.963 8.827a19.58 19.58 0 0 0 2.682 2.282 16.975 16.975 0 0 0 1.145.742ZM12 13.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"
+                  clip-rule="evenodd" />
+              </svg>
+              <p class="text-[14px] text-[#6B7280]">FCT Abuja, Nigeria</p>
+            </div>
+            <div class="flex gap-4">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#2B59DC" class="size-4">
+                <path fill-rule="evenodd"
+                  d="M1.5 4.5a3 3 0 0 1 3-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 0 1-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 0 0 6.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 0 1 1.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 0 1-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5Z"
+                  clip-rule="evenodd" />
+              </svg>
+
+              <p class="text-[14px] text-[#6B7280]">+234 810 1111111</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="border-t-2 border-t-[#D9D9D9] bg-[#F9FAFB] w-full">
+      <p class="text-[#6B7280] text-[14px] flex justify-center max-w-screen-xl mx-auto py-6">Copyright © 2024 Luminara.
+        All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Toggle Script -->
+   
+ <script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+
+</html>

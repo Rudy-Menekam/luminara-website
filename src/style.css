@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+
+
+body {
+  margin: 0;
+  background-color: #F9FAFB;
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+}
+
+/*hero section*/
+.gradient-container {
+  border: 0.5px solid transparent;
+  border-radius: 32px;
+  /* optional */
+      background: linear-gradient(#F9FAFB, #F9FAFB) padding-box, /* inner background */
+              linear-gradient(90deg, rgba(0, 0, 0, 1), rgba(102, 102, 102, 0)) border-box;
+  width: 132px;
+  padding: 9px 13px;
+}
+
+.gradient-container p {
+  font-size: 14px;
+  color: #2E2E2E;
+}
