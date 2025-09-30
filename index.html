@@ -26,15 +26,15 @@
                 aria-current="page">Home</a>
             </li>
             <li>
-              <a href="#"
+              <a href="#about"
                 class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">About</a>
             </li>
             <li>
-              <a href="#"
+              <a href="#services"
                 class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Services</a>
             </li>
             <li>
-              <a href="#"
+              <a href="#cta"
                 class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Contact</a>
             </li>
             <li>
@@ -65,13 +65,13 @@
                 class="py-2 px-3 md:p-0 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:dark:text-blue-500"
                 aria-current="page">Home</a>
            
-              <a href="#"
+              <a href="#about"
                 class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">About</a>
            
-              <a href="#"
+              <a href="#services"
                 class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Services</a>
             
-              <a href="#"
+              <a href="#cta"
                 class="py-2 px-3 md:p-0 text-[#2E2E2E] rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Contact</a>
             
               <a href="#"
@@ -95,12 +95,12 @@
             translate-x-1/2 -translate-y-1/2 z-0"></div>
 
     <div class="flex flex-col relative gap-[50px] md:flex-col lg:flex-row max-w-screen-xl py-8 mx-auto">
-      <div class="flex flex-col gap-[46px]">
+      <div class="flex flex-col gap-[46px] hero-text">
         <div class="gradient-container">
           <p> Meet Luminara</p>
         </div>
         <div>
-          <h1 class="text-[48px] font-semibold tracking-tight text-balance text-[#2E2E2E] sm:text-7xl dark:text-white">
+          <h1 class="text-[48px] font-semibold tracking-tight text-balance text-[#2E2E2E] sm:text-7xl dark:text-white hover">
             Global Technology <span class="text-[#2B59DC]">Consultancy</span></h1>
           <p class="text-[20px] text-[#2E2E2E] pt-[28px] md:pr-[276px]">We design, build, and maintain software and
             applications for startups, banks, and
@@ -110,18 +110,18 @@
           class="bg-[#3063f4] text-white px-6 py-2 rounded-md text-[16px] hover:bg-[#2b59dc] w-full md:w-[238px] h-[56px]">Free
           Consultation</button>
         <div class="flex flex-row gap-[73px] items-center">
-          <div>
-            <h1 class="text-[48px] text-[#2E2E2E]">100+</h1>
+          <div class="number">
+            <h1 class="text-[48px] text-[#2E2E2E] number-animation animate--100"></h1>
             <p class="text-[20px] text-[#6B7280]">Projects Done</p>
           </div>
           <div class="w-0.5 h-14 bg-[#6B7280]"></div>
           <div>
-            <h1 class="text-[48px] text-[#2E2E2E]">19+</h1>
+            <h1 class="text-[48px] text-[#2E2E2E] number-animation animate--19"></h1>
             <p class="text-[20px] text-[#6B7280]">Years in business</p>
           </div>
         </div>
       </div>
-      <div class="flex flex-row justify-end items-end ">
+      <div class="flex flex-row justify-end items-end animate pop">
         <img src="src/assets/images/pattern.png" class="w-[104px] h-[107px]" alt="">
         <img src="src/assets/images/hero-image.png" class="w-[740px] h-full" alt="">
       </div>
@@ -129,7 +129,7 @@
   </section>
 
   <!--About US-->
-  <section class="p-4 w-full">
+  <section id="about" class="p-4 w-full anime">
     <div class="flex flex-col gap-[48px] max-w-screen-xl py-20 md:py-40 mx-auto">
       <div>
         <p class="text-[20px] font-medium text-[#2B59DC]">About Company</p>
@@ -187,8 +187,8 @@
   </section>
 
   <!--Services-->
-  <section class="p-4 w-full bg-[#eaeffe]">
-    <div class="flex flex-col gap-[48px] max-w-screen-xl py-20 md:py-40 mx-auto">
+  <section id="services" class="p-4 w-full bg-[#eaeffe] anime">
+    <div class="flex flex-col gap-[48px] max-w-screen-xl py-20 md:py-40 mx-auto services">
       <div class="md:pr-[50%]">
         <p class="text-[20px] font-medium text-[#2B59DC]">Services</p>
         <h1 class="text-[48px] tracking-tight text-balance text-[#2E2E2E] sm:text-7xl dark:text-white pt-[20px]">
@@ -196,7 +196,7 @@
       </div>
       <div class="flex flex-col md:flex-row gap-[20px] gap-y-4">
         <!-- card 1 -->
-        <div class="col-span-12 sm:col-span-6 md:col-span-3">
+        <div class="col-span-12 sm:col-span-6 md:col-span-3 animate glow delay-1">
           <card class="w-full flex flex-col gap-[20px]">
             <img src="src/assets/images/img-1.png" alt="img-1" class="rounded-xl w-full h-70 object-cover" />
 
@@ -222,7 +222,7 @@
           </card>
         </div>
         <!-- card 2 -->
-        <div class="col-span-12 sm:col-span-6 md:col-span-3">
+        <div class="col-span-12 sm:col-span-6 md:col-span-3 animate glow delay-2">
           <card class="w-full flex flex-col gap-[20px]">
             <img src="src/assets/images/img-2.png" alt="img-1" class="rounded-xl w-full h-70 object-cover" />
 
@@ -248,7 +248,7 @@
           </card>
         </div>
         <!-- card 3 -->
-        <div class="col-span-12 sm:col-span-6 md:col-span-3">
+        <div class="col-span-12 sm:col-span-6 md:col-span-3 animate glow delay-3">
           <card class="w-full flex flex-col gap-[20px]">
             <img src="src/assets/images/img-3.png" alt="img-1" class="rounded-xl w-full h-70 object-cover" />
 
@@ -278,7 +278,7 @@
   </section>
 
   <!--WHy choose us-->
-  <section class="p-4 w-full bg-[#264fc3]">
+  <section class="p-4 w-full bg-[#264fc3] anime">
     <div class="flex flex-col md:flex-row items-center max-w-screen-xl py-20 md:py-20 mx-auto gap-[78px]">
       <div class="flex flex-col gap-[48px]">
         <div>
@@ -297,7 +297,7 @@
   </section>
 
   <!--Projects-->
-  <section class="p-4 w-full bg-[#ffffff]">
+  <section class="p-4 w-full bg-[#ffffff] anime">
     <div class="flex flex-col gap-[48px] max-w-screen-xl py-20 md:py-40 mx-auto">
       <div class="flex flex-col md:flex-row md:items-end gap-6">
         <div class="lg:pr-[30%] md:pr-[5%]">
@@ -317,7 +317,7 @@
       </div>
       <div class="flex flex-col md:flex-row gap-[30px]">
         <!-- card 1 -->
-        <div class="col-span-12 sm:col-span-6 md:col-span-3 bg-[#eaeffe] rounded-2xl p-4">
+        <div class="col-span-12 sm:col-span-6 md:col-span-3 bg-[#eaeffe] rounded-2xl p-4 ">
           <card class="w-full flex flex-col gap-[20px]">
             <img src="src/assets/images/plazz.png" alt="img-1" class="rounded-xl w-full h-85 object-cover " />
 
@@ -345,7 +345,7 @@
   </section>
 
   <!--Blog-->
-  <section class="p-4 w-full">
+  <section class="p-4 w-full anime">
     <div class="flex flex-col gap-[48px] max-w-screen-xl py-20 md:py-40 mx-auto">
       <div class="flex flex-col md:flex-row md:items-end gap-6">
         <div class="md:pr-[20%]">
@@ -438,7 +438,7 @@
   </section>
 
   <!--CTA-->
-  <section class="p-4 w-full">
+  <section id="cta" class="p-4 w-full anime">
     <div
       class="flex flex-col md:flex-row gap-2 md:justify-between max-w-screen-xl mx-auto w-full h-70 mix-blend-multiply bg-center bg-cover md:items-center justify-center py-20 px-8 md:px-24 rounded-xl overflow-hidden bg-[#264FC3] "
       style="background-image: url('src/assets/images/cta-img.png');">
