@@ -42,29 +42,6 @@ body {
         animation-timeline: view();
         animation-range: entry 0% cover 40%;
       }
-
-       /* .services {
-        animation: appear linear;
-        animation-timeline: view();
-        animation-range: entry 0% cover 40%;
-      } */
-
-      /* @keyframes slide-in {
-    from {
-      transform: translateX(-100%);
-      opacity: 0.25;
-    }
-    to {
-      transform: translateX(0%);
-      opacity: 1;
-    }
-  }
-
-  .hero-text {
-    animation: slide-in 1000ms;
-    animation-delay: 500ms;
-    animation-fill-mode: backwards;
-  } */
        @keyframes slide-in {
     from {
       transform: translateX(-100%);
@@ -109,13 +86,13 @@ body {
 }
 
 .delay-1 {
-  animation-delay: 0.6s;
+  animation-delay: 0.4s;
 }
 .delay-2 {
-  animation-delay: 0.7s;
+  animation-delay: 0.5s;
 }
 .delay-3 {
-  animation-delay: 0.8s;
+  animation-delay: 0.6s;
 }
 
 .animate.pop {
@@ -157,7 +134,7 @@ body {
   }
 }
 .animate--100 {
-  animation: counter--100 2s ease forwards;
+  animation: counter--100 1.5s ease forwards;
 }
 
 @keyframes counter--19 {
@@ -169,5 +146,5 @@ body {
   }
 }
 .animate--19 {
-  animation: counter--19 2s ease forwards;
+  animation: counter--19 1.5s ease forwards;
 }
